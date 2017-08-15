@@ -13,4 +13,7 @@ Build and train a convolution neural net to automatically segment brain tissue f
 The Stanford Centre for Reproducible Neuroscience has been working on quality control of MRI images using an automatic pipeline that computes 64 image quality metrics and uses them to train an automatic classifier, but have not been able to generalize it to new sites with different MRI parameters. Read their pre-print here: http://www.biorxiv.org/content/early/2017/07/15/111294
 
 The code for the mriqc is here: https://github.com/poldracklab/mriqc
-They would like us to try to learn their QC labels and see if deep learning can generalize better than their random forest/SVM's trained on imaging metrics 
+They would like us to try to learn their QC labels and see if deep learning can generalize better than their random forest/SVM's trained on imaging metrics
+
+## Oddball detection on fMRI and EEG data
+https://openfmri.org/dataset/ds000116/
