@@ -17,3 +17,6 @@ They would like us to try to learn their QC labels and see if deep learning can 
 
 ## Oddball detection on fMRI and EEG data
 https://openfmri.org/dataset/ds000116/
+
+## Imputation of missing modalities using voxel-based [CycleGAN](https://github.com/junyanz/CycleGAN)
+Train a generator/discriminator convolutional neural network to generate synthetic FLAIR/T1 from T1/FLAIR to enable use of complete datasets in instances of missing modalities.
