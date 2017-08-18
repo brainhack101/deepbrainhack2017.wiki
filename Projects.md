@@ -25,5 +25,7 @@ Using voxel-based 3D [CycleGAN](https://github.com/junyanz/CycleGAN), train a ge
 
 ### Time-lapse tracing of axon arbours from in vivo 2-photon images
 Train a neural network to reconstruct dynamically growing axonal arbours collected using 3D 2-photon microscopy of individually labeled neurons in living animals with a database of manual reconstructions.  The primary objective will be to track changes in individual branches over time. 
+ 
  http://ruthazerlab.mcgill.ca/downloads/stack.gif
+ 
  http://ruthazerlab.mcgill.ca/downloads/axon.gif
