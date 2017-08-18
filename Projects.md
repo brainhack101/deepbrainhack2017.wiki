@@ -24,5 +24,6 @@ https://openfmri.org/dataset/ds000116/
 Using voxel-based 3D [CycleGAN](https://github.com/junyanz/CycleGAN), train a generator/discriminator convolutional neural network to generate synthetic FLAIR/T1 from T1/FLAIR to enable the use of complete datasets in instances of missing modalities.
 
 ### Time-lapse tracing of axon arbours from in vivo 2-photon images
-Train a neural network to reconstruct dynamically growing axonal arbours collected using 3D 2-photon microscopy of individually labeled neurons in living animals.  The primary objective will be to track changes in individual branches over time.
+Train a neural network to reconstruct dynamically growing axonal arbours collected using 3D 2-photon microscopy of individually labeled neurons in living animals with a database of manual reconstructions.  The primary objective will be to track changes in individual branches over time.
 http://ruthazerlab.mcgill.ca/downloads/axon.gif
+http://ruthazerlab.mcgill.ca/downloads/stack.gif
