@@ -11,6 +11,8 @@ Using the Human Connectome Project data, train an automatic system to compute br
 ### Healthy Brain Tissue Segmentation
 Train automatic segmentation for healthy brain tissues in T1 images. [Data](https://drive.google.com/open?id=0Bxs2jGrmY82NaEx1dGlRSzlQZ00) generously provided by [Neuromorphometrics](http://www.neuromorphometrics.com/). This data was used for the [MICCAI 2012 Grand Challenge on Multi-Atlas Labeling](http://masiweb.vuse.vanderbilt.edu/workshop2012/index.php/Main_Page)
 
+![](http://www.neuromorphometrics.com/wp-content/uploads/2013/07/HalfLabeled_1103_3_167.jpg)
+
 ### Automatic Quality Control of ABIDE images
 The Stanford Centre for Reproducible Neuroscience has been working on quality control of MRI images using an automatic pipeline that computes 64 image quality metrics and uses them to train an automatic classifier, but have not been able to generalize it to new sites with different MRI parameters. Read their pre-print here: http://www.biorxiv.org/content/early/2017/07/15/111294
 
