@@ -12,6 +12,7 @@ Possible targets are listed below.
 - Detect when a seizure is happening in a given input.
 - Predict whether a seizure will happen within 60 minutes of the current sample. (note: labels will need some minor processing).
 - Predict seizures in patients whose data has not been seen (leave-one-patient-out cross-validation).  
+
 The data will be available on-site and on ElementAI's machines, and is about 38GB.
 
 ### HCP Brain Mask Segmentation
