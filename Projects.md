@@ -5,6 +5,14 @@
 ### PET Brain Mask segmentation
 Build and train a convolution neural net to automatically segment brain tissue for PET images.
 
+### EEG Seizure Detection and Prediction
+Using EEG recordings from patients with epilepsy, detect whether a seizure is currently occurring. The data was obtained from 22 patients over several hours, across 23 separate electrodes. A label of 0 indicates interictal periods (non-seizure), and a label of 1 indicates a seizure is occurring at that time.
+Possible targets are listed below. \* indicates that the labels will need to be reprocessed.
+- Detect whether a seizure is occurring in a given input (binary target).
+- Detect when a seizure is happening in a given input.
+- Predict whether a seizure will happen within 60 minutes of the current sample. \*
+- Predict seizures in patients whose data has not been seen (leave-one-patient-out cross-validation).
+
 ### HCP Brain Mask Segmentation
 Using the Human Connectome Project data, train an automatic system to compute brain masks on T1 data.
 
