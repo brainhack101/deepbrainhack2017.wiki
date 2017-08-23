@@ -31,3 +31,6 @@ Train a neural network to reconstruct dynamically growing axonal arbours collect
  http://ruthazerlab.mcgill.ca/downloads/stack.gif
  
  http://ruthazerlab.mcgill.ca/downloads/axon.gif
+
+### Automated detection of brain abnormalities causing epilepsy (Gavin Winston, UCL Institute of Neurology & MNI)
+The ultimate clinical problem is detection of brain abnormalities on MRI scans that are causing epilepsy, particularly in those with visually normal appearing scans. For the purposes of the meeting, I will bring multimodal MRI data (T1, FLAIR, multishell diffusion with DTI/NODDI, DESPOT with T1/T2 mapping) on healthy controls and patients with visible lesions, ranging from obvious to subtle. This could be posed as an outlier detection problem to detect an abnormality on a single given scan in comparison to a database of controls.
