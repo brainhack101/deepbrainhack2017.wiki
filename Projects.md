@@ -19,6 +19,8 @@ The Stanford Centre for Reproducible Neuroscience has been working on quality co
 The code for the mriqc is here: https://github.com/poldracklab/mriqc
 They would like us to try to learn their QC labels and see if deep learning can generalize better than their random forest/SVM's trained on imaging metrics
 
+Here's a writeup by Carolina Makowski about one possible quality control protocol for manual labeling: https://www.dropbox.com/s/4it50fjez1sibta/Structural_MR_QC_forLepageLab_10-08-2016.pdf?dl=0
+
 ### Oddball detection on fMRI and EEG data
 https://openfmri.org/dataset/ds000116/
 
