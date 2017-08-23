@@ -7,14 +7,18 @@ Build and train a convolution neural net to automatically segment brain tissue f
 
 ### EEG Seizure Detection and Prediction
 Using EEG recordings from patients with epilepsy, detect whether a seizure is currently occurring. The data was obtained from 22 patients over several hours, across 23 separate electrodes. A label of 0 indicates interictal periods (non-seizure), and a label of 1 indicates a seizure is occurring at that time.
-Possible targets are listed below. \* indicates that the labels will need to be reprocessed.
+Possible targets are listed below.
 - Detect whether a seizure is occurring in a given input (binary target).
 - Detect when a seizure is happening in a given input.
-- Predict whether a seizure will happen within 60 minutes of the current sample. \*
+- Predict whether a seizure will happen within 60 minutes of the current sample. (note: labels will need some minor processing).
 - Predict seizures in patients whose data has not been seen (leave-one-patient-out cross-validation).
+The data will be available on-site and on ElementAI's machines, and is about 38GB.
 
 ### HCP Brain Mask Segmentation
-Using the Human Connectome Project data, train an automatic system to compute brain masks on T1 data.
+Using the Human Connectome Project structural T1 T2 scans, learn to produce full-resolution brain masks. A label of 0 indicates 'not brain' and a label of 1 indicates 'brain'. Possible targets are listed below.
+- Given co-registered T1/T2 scans, predict the brain mask.
+- Given either a T1 or T2 scan, predict the brain mask.
+The data will be available on-site and on ElementAI's machines. Use of the data requires you to sign up for [HCP](https://db.humanconnectome.org/app/template/Login.vm). The size of the data is 74GB for T1, 74GB for T2, and 300MB for the brain masks.
 
 ### Healthy Brain Tissue Segmentation
 Train automatic segmentation for healthy brain tissues in T1 images. [Data](https://drive.google.com/open?id=0Bxs2jGrmY82NaEx1dGlRSzlQZ00) generously provided by [Neuromorphometrics](http://www.neuromorphometrics.com/). This data was used for the [MICCAI 2012 Grand Challenge on Multi-Atlas Labeling](http://masiweb.vuse.vanderbilt.edu/workshop2012/index.php/Main_Page)
