@@ -4,6 +4,7 @@
 
 ### PET Brain Mask segmentation
 Build and train a convolution neural net to automatically segment brain tissue for PET images.
+For more info, check out: https://github.com/tfunck/pet_brainmask_convnet
 
 ### EEG Seizure Detection and Prediction
 Using EEG recordings from patients with epilepsy, detect whether a seizure is currently occurring. The data was obtained from 22 patients over several hours, across 23 separate electrodes. A label of 0 indicates interictal periods (non-seizure), and a label of 1 indicates a seizure is occurring at that time.
