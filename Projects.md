@@ -40,7 +40,7 @@ Here's a writeup by Carolina Makowski about one possible quality control protoco
 https://openfmri.org/dataset/ds000116/
 
 ### Imputation of missing modalities
-Using voxel-based 3D [CycleGAN](https://github.com/junyanz/CycleGAN), train a generator/discriminator convolutional neural network to generate synthetic FLAIR/T1 from T1/FLAIR to enable the use of complete datasets in instances of missing modalities.
+Using voxel-based 3D GAN, train a generator/discriminator convolutional neural network to generate synthetic FLAIR/T1 from T1/FLAIR to enable the use of complete datasets in instances of missing modalities.
 https://github.com/ravnoor/MRI-GAN
 
 ### Time-lapse tracing of axon arbours from in vivo 2-photon images
