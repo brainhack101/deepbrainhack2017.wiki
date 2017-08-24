@@ -9,7 +9,7 @@
 **Presentations** given:
 * [Olexa Bilaniuk: **Intro to Deep Learning**](https://docs.google.com/presentation/d/13l-oGW2QHTgwUHouTFLXF2DnkAEFcefO9XHZjJRaQdE/edit?usp=sharing)
 * [Greg Kiar: BrainHack101 : How to Brain Hack](https://brainhack101.github.io/#/title)
-* [Paul Lemaitre](https://www.overleaf.com/9534846bnhsvgtjqdhg#/34579437/)
+* [Paul Lemaitre: Intro to Machine Learning](https://www.overleaf.com/9534846bnhsvgtjqdhg#/34579437/)
 
 ***
 Special Thanks to our event sponsors: 
