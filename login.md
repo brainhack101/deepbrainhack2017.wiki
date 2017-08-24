@@ -8,15 +8,14 @@ Enter your given password
 
 > source dbh_venv/bin/activate
 
-You should now see (dbh_venv) at the head of the commandline.
+You should now see (dbh_venv) at the head of the commandline, e.g.: 
+``` 
+  (dbh_venv) dbhXX@dbh: 
+```
 
 To install packages, e.g.: 
 
 > pip install numpy
-
-``` 
-  (dbh_venv) dbhXX@dbh: 
-```
 
 ipython console is installed -- recommended to use. 
 > ipython
