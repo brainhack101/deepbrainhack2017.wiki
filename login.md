@@ -21,3 +21,8 @@ import keras as k
 from keras.layer import Input, Dense
 
 Jupyter notebooks can be installed. 
+
+### Sample datasets: 
+> ls /dbh_data
+
+No write privileges on /dbh_data.  Use generators for making copies if necessary. 
