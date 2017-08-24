@@ -8,7 +8,7 @@
 
 **Presentations** given:
 * [Olexa Bilaniuk: **Intro to Deep Learning**](https://docs.google.com/presentation/d/13l-oGW2QHTgwUHouTFLXF2DnkAEFcefO9XHZjJRaQdE/edit?usp=sharing)
-
+* [Greg's BrainHack101 : How to Brain Hack](https://brainhack101.github.io/#/title)
 
 ***
 Special Thanks to our event sponsors: 
