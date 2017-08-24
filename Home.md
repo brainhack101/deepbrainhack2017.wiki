@@ -1,6 +1,6 @@
 **Welcome to the Deep BrainHack 2017 wiki!**
 
-* Join the [**BrainHack Slack**](https://brainhack-slack-invite.herokuapp.com/)
+* Join the [**BrainHack Slack**](https://brainhack-slack-invite.herokuapp.com/) -- then look for #DeepBrainhack2017 channel
 
 * Check out the [list of **Projects**](https://github.com/brainhack101/deepbrainhack2017/wiki/Projects) 
 
