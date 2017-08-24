@@ -1,6 +1,17 @@
-Welcome to the wiki!
+**Welcome to the Deep BrainHack 2017 wiki!**
 
-Check out the list of [projects](https://github.com/brainhack101/deepbrainhack2017/wiki/Projects) or our recommended [software packages](https://github.com/brainhack101/deepbrainhack2017/wiki/Software)
+* Join our [**Slack channel**](https://brainhack-slack-invite.herokuapp.com/)
 
-Presentations:
-[Olexa Bilaniuk](https://docs.google.com/presentation/d/13l-oGW2QHTgwUHouTFLXF2DnkAEFcefO9XHZjJRaQdE/edit?usp=sharing)
+* Check out the [list of **Projects**](https://github.com/brainhack101/deepbrainhack2017/wiki/Projects) 
+
+* Recommended [software packages](https://github.com/brainhack101/deepbrainhack2017/wiki/Software)
+
+**Presentations** given:
+* [Olexa Bilaniuk: **Intro to Deep Learning**](https://docs.google.com/presentation/d/13l-oGW2QHTgwUHouTFLXF2DnkAEFcefO9XHZjJRaQdE/edit?usp=sharing)
+
+
+***
+Special Thanks to our event sponsors: 
+* [McGill's HBHL initiative: Healthy Brains for Healthy Lives](https://www.mcgill.ca/hbhl/home)
+* [Element AI](https://www.elementai.com/)
+* [MCIN: McGill Centre for Integrative Neuroscience](www.mcin.ca)
