@@ -11,6 +11,9 @@
 * [Greg Kiar: BrainHack101 : How to Brain Hack](https://brainhack101.github.io/#/title)
 * [Paul Lemaitre: Intro to Machine Learning](https://www.overleaf.com/9534846bnhsvgtjqdhg#/34579437/)
 
+Other resources: 
+* [NeuroLinks](https://brainhack101.github.io/neurolinks/) : Greg's compilation of Computational Neuroscience resources
+
 ***
 Special Thanks to our event sponsors: 
 * [McGill's HBHL initiative: Healthy Brains for Healthy Lives](https://www.mcgill.ca/hbhl/home)
