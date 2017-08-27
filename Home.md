@@ -15,6 +15,7 @@
 
 Other resources: 
 * [NeuroLinks](https://brainhack101.github.io/neurolinks/) : Greg's compilation of Computational Neuroscience resources
+* [OpenMorph](https://github.com/cMadan/openMorph) : A list of freely accessible MRI data
 
 ***
 Special Thanks to our event sponsors: 
