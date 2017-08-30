@@ -1,5 +1,7 @@
 **Welcome to the Deep BrainHack 2017 wiki!**
 
+### If you attended, please take 2 minutes to fill out this [Survey](https://docs.google.com/forms/d/1MRGWwN7KujK-0UFfSG3NKgxHxAySLVbXHEcml7miJtk) -- Thank you! 
+
 * Join the [**BrainHack Slack**](https://brainhack-slack-invite.herokuapp.com/) -- then look for #DeepBrainhack2017 channel
 
 * Check out the [list of **Projects**](https://github.com/brainhack101/deepbrainhack2017/wiki/Projects) 
